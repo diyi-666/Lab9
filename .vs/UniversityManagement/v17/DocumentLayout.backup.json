@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\models\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\models\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\models\\universitycampus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\models\\universitycampus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\s1523\\source\\repos\\universitymanagement\\universitymanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A615B65F-A410-4A98-96E7-A4EFD44A4367}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAADIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T12:52:01.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Delete.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\Students\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Delete.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\Students\\Delete.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T12:43:35.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Details.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\Students\\Details.cshtml",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Details.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\Students\\Details.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T12:43:16.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvy0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T09:57:55.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T09:57:31.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAIEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T09:57:15.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "UniversityManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\appsettings.json",
+              "RelativeToolTip": "UniversityManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T09:54:42.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "UniversityManagement\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:54:07.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Models\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Models\\PaginatedList.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Models\\PaginatedList.cs",
+              "RelativeToolTip": "UniversityManagement\\Models\\PaginatedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:53:49.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "UniversityManagement\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:52:52.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Program.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Program.cs",
+              "RelativeToolTip": "UniversityManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:51:28.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "UniversityManagement\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:38:22.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Models\\Student.cs",
+              "RelativeToolTip": "UniversityManagement\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:36:20.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UniversityCampus.cs",
+              "DocumentMoniker": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Models\\UniversityCampus.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Models\\UniversityCampus.cs",
+              "ToolTip": "C:\\Users\\S1523\\source\\repos\\UniversityManagement\\UniversityManagement\\Models\\UniversityCampus.cs",
+              "RelativeToolTip": "UniversityManagement\\Models\\UniversityCampus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:35:49.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
